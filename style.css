@@ -468,3 +468,189 @@ body {
         width: 70px;
     }
 }
+
+
+/* ===================================================
+   MOBILE RESPONSIVE ADD-ON
+   style.css oda KADAISI la (last la) paste pannunga.
+   Existing design / colors / styles edhuvum maaradhu.
+   =================================================== */
+
+/* Phone browsers la address bar nala 100vh cut aagum, so dvh use pannrom */
+@supports (height: 100dvh) {
+    body {
+        height: 100dvh;
+    }
+    .wave-left {
+        height: 100dvh;
+    }
+}
+
+/* ---------- Tablet & Phone ---------- */
+@media (max-width: 768px) {
+    /* Content screen ah vida perusa irundha scroll aagum (cut aagaadhu) */
+    .page {
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: safe center;
+        padding: 16px 14px 76px; /* keezha Next button ku idam */
+    }
+
+    .heading-med {
+        font-size: 2.2rem;
+    }
+    .wish-subtext {
+        max-width: 92%;
+    }
+    .sticker {
+        width: 140px;
+        height: 140px;
+    }
+
+    /* Buttons */
+    .btn-group {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .pill-btn {
+        font-size: 1.5rem;
+        padding: 8px 30px;
+        border-width: 3px;
+    }
+
+    /* Birthday photo */
+    .birthday-photo {
+        width: min(260px, 75vw);
+        height: auto;
+        aspect-ratio: 2 / 3;
+        max-height: 50vh;
+    }
+
+    /* Envelope (flap border = box width - 6) / 2 */
+    .envelope-box {
+        width: 290px;
+        height: 190px;
+    }
+    .envelope-flap {
+        border-left-width: 142px;
+        border-right-width: 142px;
+        border-top-width: 105px;
+    }
+
+    /* Letter + heart photos */
+    .letter-container {
+        width: min(360px, 92vw);
+        padding: 20px 16px;
+    }
+    .letter-text {
+        font-size: 0.98rem;
+    }
+    .heart-frame {
+        width: 80px;
+        height: 80px;
+    }
+
+    /* Polaroid gallery: 3 photos oru row la, wrap aagum */
+    .rope-line {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+        width: 100%;
+        border-top: 3px dashed #fff;
+        padding-top: 18px;
+        margin-bottom: 15px;
+    }
+    .polaroid {
+        width: calc(33% - 14px);
+        min-width: 95px;
+        max-width: 170px;
+        padding: 6px 6px 22px;
+    }
+    .polaroid-img-box {
+        height: auto;
+        aspect-ratio: 220 / 270;
+    }
+    .love-title {
+        font-size: 2.2rem;
+        letter-spacing: 1px;
+    }
+    .love-sub {
+        font-size: 1.05rem;
+    }
+
+    /* Final page */
+    .gift-box {
+        font-size: 6rem;
+    }
+    .hug-gif {
+        width: 180px;
+    }
+    .bouquet {
+        font-size: 3.5rem;
+    }
+
+    /* Decorations & Next button */
+    .wave-right {
+        width: 150px;
+        height: 150px;
+    }
+    .corner-next {
+        bottom: max(16px, env(safe-area-inset-bottom));
+        right: 16px;
+        padding: 8px 18px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ---------- Small phones (400px and below) ---------- */
+@media (max-width: 400px) {
+    .title-big {
+        font-size: 2.6rem;
+    }
+    .script-text {
+        font-size: 2.1rem;
+    }
+    .heading-med {
+        font-size: 1.9rem;
+    }
+    .pill-btn {
+        font-size: 1.3rem;
+        padding: 8px 24px;
+    }
+    .envelope-box {
+        width: 260px;
+        height: 175px;
+    }
+    .envelope-flap {
+        border-left-width: 127px;
+        border-right-width: 127px;
+        border-top-width: 95px;
+    }
+    .polaroid {
+        min-width: 88px;
+    }
+    .love-title {
+        font-size: 1.9rem;
+    }
+    .wave-left {
+        width: 50px;
+    }
+}
+
+/* ---------- Phone landscape (height kammi) ---------- */
+@media (max-height: 500px) and (orientation: landscape) {
+    .page {
+        justify-content: flex-start;
+    }
+    .title-big {
+        font-size: 2.2rem;
+    }
+    .gift-box {
+        font-size: 4rem;
+    }
+    .birthday-photo {
+        max-height: 60vh;
+    }
+}
