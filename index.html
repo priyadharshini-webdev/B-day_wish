@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic Page Settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Title -->
+    <title>SARANYA_B'DAY</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Decorative Background -->
+    <div class="wave-left"></div>
+    <div class="wave-right"></div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti"></canvas>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 1: WELCOME -->
+    <!-- ================================= -->
+
+    <div class="page active" id="page1">
+
+        <img src="happy-cat.gif" alt="Cute Cat" class="cat-peek">
+
+        <h1 class="title-big">HEY!!</h1>
+
+        <p class="script-text">I made something for you</p>
+        <p class="script-text">Do you want to see?</p>
+
+        <div class="btn-group">
+
+            <button class="pill-btn" onclick="goToPage(3)">
+                Yes
+            </button>
+
+            <button class="pill-btn" onclick="goToPage(2)">
+                No
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 2: FUNNY RESPONSE -->
+    <!-- ================================= -->
+
+    <div class="page" id="page2">
+
+        <img src="angry_gif.gif" alt="Angry Cat" class="sticker">
+
+        <h2 class="heading-med">HOW DARE YOU</h2>
+
+        <button class="pill-btn" onclick="goToPage(1)">
+            Go back
+        </button>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 3: HAPPY CAT -->
+    <!-- ================================= -->
+
+    <div class="page" id="page3">
+
+        <img src="https://media.tenor.com/bCfpwMjfAi0AAAAM/cat-happy.gif"
+             alt="Happy Cat"
+             class="sticker">
+
+        <p class="script-text">That's a good Gurlll 💋</p>
+
+        <button class="pill-btn" onclick="goToPage(4); startConfetti();">
+            Click
+        </button>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 4: BIRTHDAY WISH -->
+    <!-- ================================= -->
+
+    <div class="page" id="page4">
+
+        <img src="https://media.tenor.com/O1-3n3K4s_sAAAAM/birthday-cat.gif"
+             alt="Birthday Cat"
+             class="sticker">
+
+        <img src="ORANGE.jpeg"
+             alt="Her Photo"
+             class="birthday-photo">
+
+        <h2 class="heading-med">HAPPY BIRTHDAY AKKA ❤️</h2>
+
+        <p class="wish-subtext">
+            My beautiful girl, A beautiful year to <br>
+            the most beautiful soul, inside and out<br>
+            I wish you a long life filled with beautiful moments and everything that truly suits you✨
+        </p>
+
+        <button class="corner-next" onclick="goToPage(5)">
+            Next ➔
+        </button>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 5: LOVE LETTER ENVELOPE -->
+    <!-- ================================= -->
+
+    <div class="page" id="page5">
+
+        <div class="envelope-box" onclick="goToPage(6)">
+
+            <div class="envelope-flap"></div>
+
+            <div class="ribbon-bow">🎀</div>
+
+        </div>
+
+        <p class="script-text envelope-label">
+            Tap here to open
+        </p>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 6: PERSONAL LETTER -->
+    <!-- ================================= -->
+
+    <div class="page" id="page6">
+
+        <div class="letter-container">
+
+            <p class="letter-text">
+                "You are seen, you are heard, and you are loved, no matter what.
+                Thank you for being the best sister in the world.
+                Remember that my love for you is boundless and endless." ❤️
+            </p>
+
+            <div class="hearts-row">
+
+                <!-- First Polaroid -->
+                <div class="polaroid">
+
+                    <div class="clip"></div>
+
+                    <div class="polaroid-img-box">
+                        <img src="SMALL.jpeg" alt="Our Memory 1">
+                    </div>
+
+                    <p class="polaroid-caption">
+                        My Favourite ❤️
+                    </p>
+
+                </div>
+
+
+                <!-- Second Polaroid -->
+                <div class="polaroid">
+
+                    <div class="clip"></div>
+
+                    <div class="polaroid-img-box">
+                        <img src="childhood.jpeg" alt="Our Memory 2">
+                    </div>
+
+                    <p class="polaroid-caption">
+                        Forever Together 💕
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button class="corner-next" onclick="goToPage(7)">
+                Click here 📸
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 7: PHOTO GALLERY -->
+    <!-- ================================= -->
+
+    <div class="page pink-page" id="page7">
+
+        <div class="rope-line">
+
+            <!-- Photo 1 -->
+            <div class="polaroid">
+
+                <div class="clip"></div>
+
+                <div class="polaroid-img-box">
+                    <img src="SMALL.jpeg" alt="Akka Polaroid 1">
+                </div>
+
+            </div>
+
+
+            <!-- Photo 2 -->
+            <div class="polaroid">
+
+                <div class="clip"></div>
+
+                <div class="polaroid-img-box">
+                    <img src="SAREE.jpeg" alt="Akka Polaroid 2">
+                </div>
+
+            </div>
+
+
+            <!-- Photo 3 -->
+            <div class="polaroid">
+
+                <div class="clip"></div>
+
+                <div class="polaroid-img-box">
+                    <img src="ZOOO.jpeg" alt="Akka Polaroid 3">
+                </div>
+
+            </div>
+
+        </div>
+
+        <h2 class="love-title">I LOVE YOU</h2>
+
+        <p class="love-sub">
+            LOVE YOU FOREVER AND EVER TILL WE ARE OLD AND WRINKLE💕
+        </p>
+
+        <button class="corner-next" onclick="goToPage(8)">
+            Click here 🎁
+        </button>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 8: SURPRISE GIFT -->
+    <!-- ================================= -->
+
+    <div class="page" id="page8">
+
+        <p class="script-text">
+            Here's a surprise for you!!!
+        </p>
+
+        <div class="gift-box" onclick="goToPage(9); startConfetti();">
+            🎁
+        </div>
+
+        <p class="gift-hint">
+            Tap here 👆
+        </p>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 9: VIRTUAL HUG -->
+    <!-- ================================= -->
+
+    <div class="page" id="page9">
+
+        <p class="script-text">
+            Here is virtual hug for you
+        </p>
+
+        <div class="hug-row">
+
+            <img src="hug.gif"
+                 alt="Virtual Hug"
+                 class="hug-gif">
+
+            <div class="bouquet">💐</div>
+
+        </div>
+
+        <h3 class="final-wish">
+            ONCE AGAIN HAPPY BIRTHDAY!!!💜
+        </h3>
+
+    </div>
+
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
